@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /products/reels-creator-pack/preview.html
+Sitemap: https://motion-market-osama-71f0.vercel.app/sitemap.xml
